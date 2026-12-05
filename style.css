@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.nav-img{
+    background: url(images/desktop/image-hero.jpg);
+}
+
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 100px; 
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+li{
+    color: white;
+    padding-right: 20px;
+}
+
+.nav-text-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 100px;
+}
+
+.nav-text{
+    width: 300px;
+    text-transform: uppercase;
+    border: 2px solid white;
+    color: white;
+    padding-left: 20px;
+}
+
+.main-container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 100px;
+}
+
+.main-container-flex{
+    display: flex;
+    align-items: flex-end;
+}
+
+.img-interactive {
+    width: 100%;
+    max-width: 600px;
+}
+
+.img-interactive img {
+    width: 100%;
+    
+}
+
+.main-text-container{
+    transform: translateX(-10%);
+    background-color: white;
+    padding: 20px;
+ 
+}
+
+.main-text{
+    text-transform: uppercase;
+    padding-bottom: 20px;
+}
