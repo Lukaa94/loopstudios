@@ -4,6 +4,10 @@
     box-sizing: border-box;
 }
 
+:root{
+    --Grey-200: hsl(0, 0%, 85%)
+}
+
 ul{
     list-style: none;
 }
@@ -101,6 +105,12 @@ ul{
     padding: 10px;
     text-transform: uppercase;
 }
+
+.box:hover{
+    background-color: black;
+    color: white;
+}
+
 .cards-container{
     display: flex;
     gap: 50px;
@@ -178,7 +188,7 @@ ul{
 }
 
 .foo-bcg{
-    background-color: red;
+    background-color: black;
 }
 
 .foo{
@@ -217,6 +227,6 @@ ul{
 }
 
 .foo-links p{
-    color: white;
+    color: var(--Grey-200);
 }
 
